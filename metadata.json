@@ -1,0 +1,6 @@
+{
+  "name": "Luxus Camisa de fútbol",
+  "description": "Sistem Informasi Penjualan & Pemesanan Jersey Premium Luxus Camisa de fútbol - Nike, Adidas & Puma dengan detail ukuran, harga, keranjang kustom, dan riwayat pemesanan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
